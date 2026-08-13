@@ -1,0 +1,49 @@
+
+body {
+    background-color: #53ffb2;
+    h1 {
+        font-size: 40px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    h2 {
+        font-size: 30px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    h3 {
+        font-size: 25px;
+        font-family: Georgia, 'Times New Roman', Times, serif;
+    }
+    p {
+        font-size: 20px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        background-color: rgb(14, 226, 39);
+    }
+    ol {
+        font-size: 30px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+    table {
+        font-size: 30px;
+        font-family: Verdana, Geneva, Tahoma, sans-serif;
+        background-color: seagreen;
+        text-align: center;
+        border-color: black;
+        margin-right: 40px;
+        margin-left: 40px;
+    }
+    img {
+        border: 5px solid rgb(0, 0, 0);
+        width: 500px;
+        height: 400px;
+        margin-top: 20px;
+        margin-right: 50px;
+        margin-left: 50px;
+    }
+}
+.padre {
+    background-color: rgb(223, 255, 80);
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 25px;
+}
